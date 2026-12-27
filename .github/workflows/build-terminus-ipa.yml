@@ -29,7 +29,6 @@ jobs:
             -target Terminus \
             -configuration Release \
             -sdk iphoneos \
-            -destination "generic/platform=iOS" \
             CONFIGURATION_BUILD_DIR=$PWD/build/Release-iphoneos \
             ARCHS=arm64e \
             CODE_SIGNING_ALLOWED=NO \
